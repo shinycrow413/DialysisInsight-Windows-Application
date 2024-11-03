@@ -1,6 +1,6 @@
 ﻿namespace DialysisInsight
 {
-    partial class Form5
+    partial class Calendar
     {
         /// <summary>
         /// Required designer variable.
@@ -30,14 +30,14 @@
         {
             SuspendLayout();
             // 
-            // Form5
+            // Calendar
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
-            ClientSize = new Size(870, 553);
+            ClientSize = new Size(910, 553);
             ControlBox = false;
-            Name = "Form5";
+            Name = "Calendar";
             ShowIcon = false;
             ShowInTaskbar = false;
             ResumeLayout(false);

@@ -10,9 +10,9 @@ using System.Windows.Forms;
 
 namespace DialysisInsight
 {
-    public partial class Form5 : Form
+    public partial class Calendar : Form
     {
-        public Form5()
+        public Calendar()
         {
             InitializeComponent();
         }
